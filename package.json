@@ -1,0 +1,15 @@
+{
+  "name": "rootweb",
+  "private": true,
+  "engines": { "node": ">=20.6" },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "worker": "tsx --env-file=.env worker/index.ts",
+    "collect": "tsx --env-file=.env worker/index.ts enqueue",
+    "check": "tsx --env-file=.env worker/check.ts"
+  },
+  "dependencies": { "bullmq": "^5.0.0", "ioredis": "^5.4.0", "next": "^15.0.0", "pg": "^8.13.0", "react": "^19.0.0", "react-dom": "^19.0.0" },
+  "devDependencies": { "@types/node": "^22.0.0", "@types/pg": "^8.11.0", "@types/react": "^19.0.0", "tsx": "^4.19.0", "typescript": "^5.6.0" }
+}
